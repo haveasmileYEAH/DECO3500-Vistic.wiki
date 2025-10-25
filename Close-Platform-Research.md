@@ -20,7 +20,7 @@ Search the Web: For messages forwarded multiple times, WhatsApp introduced a fea
 
 Change the Group Privacy Settings: In previous versions of WhatsApp, anyone possessing a user's phone number could directly add them to group chats. Users can now modify these settings within the app, ensuring that other users can only send invitations, and users must accept these invitations before joining group chats.
 
-# WeChat / QQ：
+# WeChat / QQ
 
 Tencent, the parent company of WeChat and QQ, is using the Suzaku large model alongside related algorithms and image recognition technology to verify published content. Users or teams wishing to publish content must register a public account, and all content published within these accounts will undergo automated algorithmic checks. Additionally, for AI-generated content, users must label which parts were created by AI; otherwise, such content will be restricted from dissemination.
 
