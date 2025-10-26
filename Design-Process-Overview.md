@@ -1,5 +1,5 @@
 #  Conference poster & Promotional Material
-1. Our project page: https://github.com/haveasmileYEAH/DECO3500-Vistic
-* 1. Poster: docs/Poster.pdf
-* 1. Promotional Brochure for the project information: docs/Promotional Brochure_1.pdf
-* 1. Promotional Brochure for the group and design information: docs/Promotional Brochure_2.pdf
+* Our project page: https://github.com/haveasmileYEAH/DECO3500-Vistic
+* Poster: docs/Poster.pdf
+* Promotional Brochure for the project information: docs/Promotional Brochure_1.pdf
+* Promotional Brochure for the group and design information: docs/Promotional Brochure_2.pdf
