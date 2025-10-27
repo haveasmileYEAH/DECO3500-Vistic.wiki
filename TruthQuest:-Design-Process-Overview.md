@@ -27,6 +27,42 @@ Our project, **TruthQuest**, addresses this through a **collaborative fake news 
 
 ![LiteratureInsight](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/LiteratureInsight.png)
 
+## Summary
+Our research examined how existing open and closed social platforms detect and manage misinformation, highlighting both technological and social limitations that shaped our design opportunity.
+
+## Closed Platform Insights (WhatsApp, Messenger, WeChat, QQ, Line)
+
+Closed platforms like WhatsApp, WeChat, and Line primarily focus on slowing the spread of false information rather than directly verifying it.
+
+Due to end-to-end encryption and privacy constraints, these systems cannot fully analyse or intervene in private conversations.
+
+## Open Platform Insights (Facebook/Instagram, Twitter/X, YouTube)
+
+In contrast, open networks like Meta, X (formerly Twitter), and YouTube emphasise **community moderation, transparency tools, and AI-assisted detection**, though each approach reveals distinct weaknesses.
+
+### Meta (Facebook/Instagram):
+
+Meta’s Third-Party Fact-Checking Program (2016–2024) partnered with IFCN-certified organisations (AFP, PolitiFact, Reuters) to review flagged posts.
+The process relied on **AI-assisted detection and human verification**, but proved too **slow and resource-heavy**; misinformation often spread faster than corrections.
+
+After retiring its transparency tool CrowdTangle (2024), Meta replaced it with the limited Meta Content Library and began testing a new **AI + Community-based model**, inspired by X’s Community Notes.
+
+In this system, users collaboratively write (context notes) under posts, which are published only if raters from diverse viewpoints agree, marking a shift toward distributed, peer-driven truth assessment.
+
+### X (Twitter):
+
+X’s Community Notes and recent AI-generated notes pilots represent one of the largest crowd-based verification experiments.
+
+The model promotes **social transparency** - users see contextual notes directly under posts - but remains **slow **(average 9-hour delay) and prone to **bias or manipulation**.
+
+The closing of the public API in 2023 also limited external research and oversight.
+
+### YouTube:
+
+Relies on **information panels** linking to credible sources (e.g., WHO, Reuters) and AI-based moderation to remove low-quality content.
+
+However, these interventions are **surface-level**, as contextual labels do not prevent misinformation from spreading.
+
 # Design Process
 
 ![BrainstormZone](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/BrainstormZone.png)
