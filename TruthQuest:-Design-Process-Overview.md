@@ -196,7 +196,7 @@ The insights gained will guide future iterations of crowd-based fact-checking sy
 
 # Team Contribution
 
-* **Zhetong Zhang**:  led the technical development of the prototype, building the backend functionality and contributing to background research on closed social platforms. He also supported Wiki documentation and system integration.
+* **Zhetong Zhang**:  led the technical development of the prototype, building the backend functionality and contributing to background research on closed social platforms. He also supported README.md, Wiki documentation and system integration.
 
 * **Padmavathi Venkatachalam**: focused on background research for open platforms, designed the UI and Figma prototype, and coordinated the pitch flow, final poster design and documentation. 
 
