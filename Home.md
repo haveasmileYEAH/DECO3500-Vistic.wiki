@@ -15,10 +15,10 @@ Thank you once again for using and browsing our project！
 ### Team: Team 5 - VISTIC
 
 ### Team member
-* Kalyani Tenneti
-* Rachitha Caldera
-* Zhetong Zhang
-* Abhinav Kataria 
-* Padmavathi Venkatachalam
+* Kalyani Tenneti 48386117
+* Rachitha Caldera 48571285
+* Zhetong Zhang 46929592
+* Abhinav Kataria 48794646
+* Padmavathi Venkatachalam 48707187
 
 Note: When running the code, you must include the Supabase Key to access the database content for proper execution. The private Key should not be uploaded to GitHub. Therefore, we have included a file containing the Key during the assignment submission process called **.env**. Please download this file and copy it to your project's root directory. For detailed usage instructions, refer to the README.md.
