@@ -142,6 +142,24 @@ The game transforms a public location into a temporary collaborative environment
 
 The physical setup (two players and one audience screen) creates a micro-space for interaction.
 
+# Final Prototype Screenshot
+
+## Player 1
+
+![Player 1](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/Player%201.png)
+
+## Player 2
+
+![Player 2](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/Player%202.png)
+
+## Audience
+
+![Audience](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/Audience.png)
+
+## Display
+
+![Display](https://raw.githubusercontent.com/haveasmileYEAH/DECO3500-Vistic/main/docs/Display.png)
+
 # Evaluation and insights
 
 ## Findings
