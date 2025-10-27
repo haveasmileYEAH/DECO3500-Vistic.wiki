@@ -2,31 +2,16 @@ Welcome to the DECO3500-Vistic wiki!
 
 This space captures our journey in exploring fake news detection and designing interactive ways to educate students about misinformation and scams.
 
-Progress So Far:
+We proudly present our project: TRUTHQUEST - A community-based fake news verification street challenge program, a web-based system designed to provide a simulated environment for the creation of fake news and its resulting impacts on university students.
 
-Background research into misinformation and fake news circulation.
+Our design process, group discussion logs, development workflow, preliminary validation results, and evaluation outcomes are all documented in the GitHub Wiki. The navigation menu on the right enables quick access to these sections.
 
-User interviews and observation studies (WhatsApp forward simulation).
+Detailed information has been provided in different sections. We aim to create an engaging, highly social, and transparent process for users to discern fake news.
 
-Identified gaps in tools and practices.
+Thank you once again for using and browsing our project！
 
-Prototype direction: Campus Kiosk + Quiz Game (Kahoot-style).
+Course: Social And Mobile Computing (DECO3500)
+Team: Team 5 - VISTIC
+Team member: Kalyani Tenneti, Rachitha Caldera, Zhetong Zhang, Abhinav Kataria, Padmavathi Venkatachalam
 
-Research & Literature:
 
-User Interviews & Observations:
-User Interviews:
-
-**Observations**: From our WhatsApp simulation activity (RBI ₹500 rumour, 4-day work week news):
-**Themes:**
-
-* Trust in Sender - Many judged credibility by who sent the message, not the content.
-* Lack of Verification Skills - Some did not know how or where to fact-check.
-* Generational Differences - Senior citizens trusted and shared more; younger/professionals checked before sharing.
-* Helping Without Checking- A few wanted to “warn others” or “help” by forwarding, even without confirming truth.
-
-Tools Explored:
-
-Gaps Identified:
-
-Next Steps:
