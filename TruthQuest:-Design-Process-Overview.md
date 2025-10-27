@@ -195,15 +195,16 @@ TruthQuest serves as a **research probe** to study:
 The insights gained will guide future iterations of crowd-based fact-checking systems, informing design choices for fairness, transparency, and engagement.
 
 # Team Contribution
-* Zhetong Zhang:  led the technical development of the prototype, building the backend functionality and contributing to background research on closed social platforms. He also supported Wiki documentation and system integration.
 
-* Padmavathi Venkatachalam: focused on background research for closed platforms, designed the UI and Figma prototype, and coordinated the pitch flow, final poster design and documentation. 
+* **Zhetong Zhang**:  led the technical development of the prototype, building the backend functionality and contributing to background research on closed social platforms. He also supported Wiki documentation and system integration.
 
-* Kalyani Tenneti: assisted with backend development, implemented key CSS elements, and contributed to early research synthesis and documentation.
+* **Padmavathi Venkatachalam**: focused on background research for closed platforms, designed the UI and Figma prototype, and coordinated the pitch flow, final poster design and documentation. 
 
-* Rachitha Caldera:  designed the CSS for the audience interface and created the project brochure for the exhibition.
+* **Kalyani Tenneti**: assisted with backend development, implemented key CSS elements, and contributed to early research synthesis and documentation.
 
-* Abhinav Kataria: conducted user interviews and observations, and provided thematic findings.
+* **Rachitha Caldera**:  designed the CSS for the audience interface and created the project brochure for the exhibition.
+
+* **Abhinav Kataria**: conducted user interviews and observations, and provided thematic findings.
 
 
 
