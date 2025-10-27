@@ -72,7 +72,7 @@ After completing the project design, we plan to conduct an evaluation. Consideri
 
 # Result
 
-After communicating with the above 5 students with the other 30 students, we have drawn several conclusions.
+After communicating with the above 5 students and observing the other 30 students, we have drawn several conclusions.
 
 We believe that users' familiarity with news topics reflects their perspective on issues. When users are thoroughly knowledgeable about a subject, they can quickly and accurately discern the authenticity of news reports. Conversely, when users have no prior understanding of a topic, they tend not to form a bias and will swiftly skip the question. The most dangerous scenario, however, involves users in areas of relative familiarity. Though they possess some knowledge, they struggle to make swift and accurate judgments. This ambiguity is precisely where fake news exerts its greatest influence. Therefore, our system prototype aims to help users understand that when they don't fully grasp a matter, they should maintain rationality and independent thinking, avoiding being swayed by chaotic information.
 
@@ -86,4 +86,4 @@ Simultaneously, we recognise that the “Same Time & Same Place” aspect of Soc
 
 We prepared five questions for users playing different roles. These questions will be analysed as outcomes to ensure their answers can serve as results for our system and future outlook.
 
-It should be noted that all users we engaged during gameplay and interviews were university students, encompassing both undergraduate and graduate students. We did not consider comparing university students with older users simultaneously, as older users may possess greater prior knowledge and heightened rationality, potentially leading to less accurate information. This is why we designated university students as our target users during system design, with the system's design philosophy centred around their characteristics
+It should be noted that all users we engaged during gameplay and interviews were university students, encompassing both undergraduate and graduate students. We did not consider comparing university students with older users simultaneously, as older users may possess greater prior knowledge and heightened rationality, potentially leading to less accurate information. This is why we designated university students as our target users during system design, with the system's design philosophy centred around their characteristics.
