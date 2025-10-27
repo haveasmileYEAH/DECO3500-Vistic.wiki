@@ -72,7 +72,7 @@ After completing the project design, we plan to conduct an evaluation. Consideri
 
 # Result
 
-After communicating with and observing five classmates, we have drawn several conclusions.
+After communicating with the above 5 students with the other 30 students, we have drawn several conclusions.
 
 We believe that users' familiarity with news topics reflects their perspective on issues. When users are thoroughly knowledgeable about a subject, they can quickly and accurately discern the authenticity of news reports. Conversely, when users have no prior understanding of a topic, they tend not to form a bias and will swiftly skip the question. The most dangerous scenario, however, involves users in areas of relative familiarity. Though they possess some knowledge, they struggle to make swift and accurate judgments. This ambiguity is precisely where fake news exerts its greatest influence. Therefore, our system prototype aims to help users understand that when they don't fully grasp a matter, they should maintain rationality and independent thinking, avoiding being swayed by chaotic information.
 
